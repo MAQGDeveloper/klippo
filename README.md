@@ -1,6 +1,6 @@
 # Klippo
 
-App gratuita para Android que guarda en tu galería videos y fotos de Instagram, TikTok, X, Facebook, Threads, Bluesky, Reddit y Pinterest.
+App gratuita para Android que guarda en tu galería videos y fotos de Instagram, TikTok, YouTube, X, Facebook, Threads, Bluesky, Reddit y Pinterest.
 
 **Página y descarga:** https://klippo.web.app
 
